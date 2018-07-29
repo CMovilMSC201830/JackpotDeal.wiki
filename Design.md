@@ -1,0 +1,1 @@
+Here you can find all the diagrams related with the design of the app.
