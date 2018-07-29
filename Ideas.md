@@ -1,1 +1,1 @@
-TODO
+Here are the description of all the project ideas.
