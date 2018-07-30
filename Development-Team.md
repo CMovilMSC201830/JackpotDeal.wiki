@@ -1,4 +1,4 @@
-Juan Pablo Castiblanco - [Juanap12](https://github.com/Juanap12) :
+Juan Pablo Castiblanco - [Juanap12](https://github.com/juanap12) :
 <br>
 <img src="" alt="Juan Pablo Castiblanco" width="200" height="200">
 <p>
