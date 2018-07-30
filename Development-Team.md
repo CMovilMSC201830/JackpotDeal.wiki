@@ -28,6 +28,8 @@ These are the programming languages that I have used:
 <br>
 <img src="" alt="Diego Millan" width="200" height="200">
 <p>
+I'm a Senior Software Engineer with proven understanding of data structures, algorithms and back-end development best practices.
+Favorite programming language: Python, Haskell.
 </p>
 
 ***
