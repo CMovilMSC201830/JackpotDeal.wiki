@@ -2,7 +2,16 @@ Juan Pablo Castiblanco - [Juanap12](https://github.com/Juanap12) :
 <br>
 <img src="https://avatars0.githubusercontent.com/u/30246409?s=460&v=4" alt="Juan Pablo Castiblanco" width="200" height="200">
 <p>
-</p>
+Currently I'm studying systems engineering at Pontificia Universidad Javeriana from Bogotá. My emphasis is software development.
+
+These are the programming languages that I have used:
+
+* C++
+* Java
+* Python
+* C#
+* JavaScript
+* SQL
 
 
 ***
