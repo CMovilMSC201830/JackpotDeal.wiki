@@ -24,7 +24,7 @@ These are the programming languages that I have used:
 
 ***
 
-# Diego Millan - [diegomillan](https://github.com/diegomillan):
+# Diego Millán - [diegomillan](https://github.com/diegomillan):
 <br>
 <img src="" alt="Diego Millan" width="200" height="200">
 <p>
