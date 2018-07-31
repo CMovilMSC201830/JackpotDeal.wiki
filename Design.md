@@ -1,4 +1,9 @@
 Here you can find all the diagrams related with the design of the apps.
+## SafeZone:
+### Use Case Diagram:
+<a href="https://github.com/CMovilMSC201830/JackpotDeal/blob/master/Diagrams/SafeZone/SafeZone%20use%20cases.png"><img src="https://github.com/CMovilMSC201830/JackpotDeal/blob/master/Diagrams/SafeZone/SafeZone%20use%20cases.png" /></a>
+### Class Diagram: 
+
 ## College Meetings:
 ### Use Case Diagram:
 <a href="https://github.com/CMovilMSC201830/JackpotDeal/blob/master/Diagrams/CollegeMeetings/Coolege%20Meetings%20UC.png"><img src="https://github.com/CMovilMSC201830/JackpotDeal/blob/master/Diagrams/CollegeMeetings/Coolege%20Meetings%20UC.png" title="College Meetings Use Case Diagram" /></a>
