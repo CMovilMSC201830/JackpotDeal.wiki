@@ -13,15 +13,6 @@ These are the programming languages that I have used:
 * JavaScript
 * SQL
 
-
-***
-
-# Diego Hernandez:
-<br>
-<img src="" alt="Diego Hernandez" width="200" height="200">
-<p>
-</p>
-
 ***
 
 # Diego Millán - [diegomillan](https://github.com/diegomillan):
