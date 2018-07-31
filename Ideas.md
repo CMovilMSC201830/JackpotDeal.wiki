@@ -1,6 +1,7 @@
 Here are the description of all the project ideas.
 
 ## Idea 1
-## Idea 2
+## SafeZone
+SafeZone is an app that can be designed to help users stay alert of safety issues (using criminality probabilities) in their area, and data analytics. It will also have an alert button to inform the police and GPS feature to show your location to the police. We would implement this for Bogota.
 ## College Meetings
 In this app the users will be students. Each of them should register their schedules (also calendar events) into the app. When a university group is conformed (dance groups, sport teams, reading clubs, etc ...), the app will create a conflict matrix between the calendars of the possible members and will suggest a meeting hour, then the meeting place will be fixed and the app should be able to guide the user to the meeting place using the GPS. Also, 10 minutes before the meeting starts, the app will send a notification and the GPS will be turned on, letting know every member where are located each one of the other group members. If the group is already conformed, it will let new group members know the usual meeting schedules of the group and if their personal schedule its compatible with the group schedule.
