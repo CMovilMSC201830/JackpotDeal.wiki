@@ -1,6 +1,7 @@
 Here are the description of all the project ideas.
 
-## Idea 1
+## Quick Trip
+It's an app that allows people to request a Rickshaw/Pedicab for a short distance ride. The passengers can share the same ride. Instead of having fixed departure locations, people can even start a ride from their own house. Mainly, it'll help people to travel faster between public transport stations and their office/home/college.
 ## SafeZone
 SafeZone is an app that can be designed to help users stay alert of safety issues (using criminality probabilities) in their area, and data analytics. It will also have an alert button to inform the police and GPS feature to show your location to the police. We would implement this for Bogota.
 ## College Meetings
