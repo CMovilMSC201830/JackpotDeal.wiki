@@ -6,6 +6,4 @@
 
 # Final idea:
 
-Safe Zone
-
-[Safe Zone Presentation](https://github.com/CMovilMSC201830/JackpotDeal/blob/master/Presentaci%C3%B3n/Safe%20Zone.pdf)
+[Safe Zone (presentation)](https://github.com/CMovilMSC201830/JackpotDeal/blob/master/Presentaci%C3%B3n/Safe%20Zone.pdf)
